@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#b9e3ff" />
+    <title>For Hanane — from Islem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="canvas-root" class="canvas-root" aria-hidden="true"></div>
+
+    <main class="ui" aria-label="Hanane's garden, a gift from Islem">
+      <header class="hero">
+        <p class="eyebrow">From Islem</p>
+        <h1>Hanane&rsquo;s garden</h1>
+        <p class="sub">Tap a bloom to open a note.</p>
+      </header>
+
+      <p class="footer-note">With love, Islem</p>
+    </main>
+
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-text"
+      hidden
+    >
+      <div class="modal-backdrop" id="modal-backdrop" tabindex="-1"></div>
+      <div class="modal-panel" id="modal-panel">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close note">&times;</button>
+        <h2 id="modal-title"></h2>
+        <p id="modal-text"></p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
